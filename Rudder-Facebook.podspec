@@ -1,6 +1,4 @@
-require 'json'
-
-package = JSON.parse(File.read(File.join(__dir__, 'package.json')))
+# NOTE: CocoaPods trunk is read-only. This is the last CocoaPods config for this pod (last published: 2.4.0). New releases ship via Swift Package Manager only.
 
 facebook_sdk_version = ['>= 17.0.2', '< 19.0']
 rudder_sdk_version = '~> 1.12'
@@ -9,7 +7,7 @@ facebook_app_events = 'FBSDKCoreKit'
 
 Pod::Spec.new do |s|
     s.name             = 'Rudder-Facebook'
-    s.version          = package['version']
+    s.version          = '2.4.0'
     s.summary          = 'Privacy and Security focused Segment-alternative. Facebook App Events Native SDK integration support.'
 
     s.description      = <<-DESC
