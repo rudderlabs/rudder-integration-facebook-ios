@@ -17,7 +17,15 @@ More information on RudderStack can be found [here](https://github.com/rudderlab
 
 1. Add [Facebook](http://Facebook.google.com) as a destination in the [Dashboard](https://app.rudderstack.com/).
 
-2. Rudder-Facebook is available through [CocoaPods](https://cocoapods.org). To install it, add the following line to your Podfile and followed by `pod install`:
+2. Rudder-Facebook is available through [Swift Package Manager](https://www.swift.org/documentation/package-manager/). In Xcode, go to **File > Add Package Dependencies**, enter `https://github.com/rudderlabs/rudder-integration-facebook-ios` and add the `Rudder-Facebook` product. Or add it to your `Package.swift`:
+
+```swift
+.package(url: "https://github.com/rudderlabs/rudder-integration-facebook-ios", from: "2.4.0")
+```
+
+> **Note:** CocoaPods trunk is read-only, so Rudder-Facebook is no longer published to CocoaPods. The versions already published there keep working. New features, fixes and maintenance releases ship only through Swift Package Manager. Use SPM, or move to it, to get the latest updates.
+
+Existing CocoaPods users can keep using:
 
 ```ruby
 pod 'Rudder-Facebook'
